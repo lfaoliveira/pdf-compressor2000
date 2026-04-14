@@ -37,4 +37,4 @@ Contribuições são bem-vindas!
 
 ## Autor
 
-- [Luiz Elias](https://github.com/luizelias8)
+- [Luis Felipe Araujo](https://github.com/lfaoliveira)

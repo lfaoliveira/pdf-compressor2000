@@ -1,0 +1,36 @@
+version = 1
+revision = 3
+requires-python = ">=3.10"
+
+[[package]]
+name = "comprimir-pdf"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "ghostscript" },
+    { name = "pysimplegui" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "ghostscript", specifier = ">=0.8.1" },
+    { name = "pysimplegui", specifier = ">=6.0" },
+]
+
+[[package]]
+name = "ghostscript"
+version = "0.8.1"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/1e/4d/12eb41060aa530f22f5233bdc3bfa5c3f444c86e2853100cff9781536baa/ghostscript-0.8.1.tar.gz", hash = "sha256:7cfa85d201036bf87890e425b4a0cdc9749abc4670a4492ae2aa66ad792b1388", size = 28590, upload-time = "2025-05-28T19:19:57.129Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/3e/ef/8d76a3cb0fb62757edae6e3e5c9cdbde35402157cbea1b05d0c1b8ddf0c0/ghostscript-0.8.1-py3-none-any.whl", hash = "sha256:a801d1f0e3321d87c394d8c8f7d38e413692474c8a5cab7673b1b7f3a2c4b811", size = 25906, upload-time = "2025-05-28T19:19:55.609Z" },
+]
+
+[[package]]
+name = "pysimplegui"
+version = "6.0"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/af/00/cf5e10d2842108f9295c7399960a4266e480eaa385729460cb52112340de/pysimplegui-6.0.tar.gz", hash = "sha256:508fa715a4fecdcde5d74b20bf473151bc5d57588b9851cc9d781519c3fbd87d", size = 477915, upload-time = "2026-04-14T16:16:24.764Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/d7/7d/17747200055182aeeac2a7f508adf968cb3ef08595480a030c7e828e285c/pysimplegui-6.0-py3-none-any.whl", hash = "sha256:cc3f0dbdb0f21452a366794be7e0e26d842b3f3a7cb5580e403680d4183151f2", size = 479810, upload-time = "2026-04-14T16:16:23.589Z" },
+]

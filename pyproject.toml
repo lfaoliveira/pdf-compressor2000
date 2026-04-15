@@ -1,0 +1,10 @@
+[project]
+name = "comprimir-pdf"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "ghostscript>=0.8.1",
+    "pysimplegui>=6.0",
+]

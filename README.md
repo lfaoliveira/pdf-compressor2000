@@ -1,40 +1,40 @@
-# Compressor de PDFs com Ghostscript e PySimpleGUI
+# PDF Compressor with Ghostscript and PySimpleGUI
 
-## Funcionalidades
+## Features
 
-- **Compressão de PDFs**: O script utiliza Ghostscript para reduzir o tamanho de arquivos PDF, mantendo a qualidade ajustada conforme necessário.
-- **Interface Gráfica**: Fácil de usar, permite a seleção de arquivos e configuração de opções de compressão.
-- **Configurações de Qualidade**: Permite escolher entre diferentes níveis de qualidade como `screen`, `ebook`, `printer`, `prepress` e `default`.
-- **Detecção Automática do Ghostscript**: O script localiza automaticamente o executável do Ghostscript no sistema.
+- **PDF Compression**: Uses Ghostscript to reduce PDF file size while preserving quality according to your selected level.
+- **Graphical Interface**: Easy to use, with file selection and compression options.
+- **Quality Presets**: Supports different quality levels such as `screen`, `ebook`, `printer`, `prepress`, and `default`.
+- **Automatic Ghostscript Detection**: Automatically locates the Ghostscript executable on your system.
 
-## Requisitos
+## Requirements
 
-- Python 3.6 ou superior
-- [Ghostscript](https://www.ghostscript.com/) instalado no sistema
-- Bibliotecas Python: `PySimpleGUI`, `ghostscript`, `shutil`
+- Python 3.10+
+- [Ghostscript](https://www.ghostscript.com/) installed and available on your system
+- [uv](https://docs.astral.sh/uv/) installed
 
-## Instalação
+## Installation
 
-Clone o repositório e instale as dependências necessárias:
+Clone the repository and install dependencies with uv:
 
-```
+```bash
 git clone https://github.com/luizelias8/comprimir-pdf.git
 cd comprimir-pdf
-pip install -r requirements.txt
+uv sync
 ```
 
-## Uso
+## Usage
 
-Execute o script principal para abrir a interface gráfica:
+Run the main script with uv:
 
+```bash
+uv run comprimir_pdf.py
 ```
-python comprimir_pdf.py
-```
 
-## Contribuição
+## Contributing
 
-Contribuições são bem-vindas!
+Contributions are welcome.
 
-## Autor
+## Author
 
 - [Luis Felipe Araujo](https://github.com/lfaoliveira)
